@@ -1,5 +1,5 @@
 # Rubenildo Plantas
 
-Site estático: vasos de cimento, floricultura e viveiro.
+Site em um único arquivo (`index.html`), sem build. Base: modelo MIT da 8B (ver LICENSE e CREDITS.md).
 
-Abra `index.html` no navegador. Contato e produtos ficam em `dados.js`.
+Pendências: número em `const WHATSAPP` (fim do index.html), endereço, horário e fotos reais (as atuais são provisórias, do modelo).
