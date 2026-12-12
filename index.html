@@ -727,7 +727,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <li><a class="m-text-2 m-link menu__link" href="#contact">Contato</a></li>
       </ul>
     </nav>
-    <p class="menu__foot m-text-4"><span>Vasos · Flores · Mudas</span><a class="m-link" href="#contact">Fazer pedido</a></p>
+    <p class="menu__foot m-text-4"><span>Sítio São Francisco · 8h às 16h30</span><a class="m-link" href="https://wa.me/5583998761770" target="_blank" rel="noopener">WhatsApp (83) 99876-1770</a><a class="m-link" href="#contact">Fazer pedido</a></p>
   </div>
 </header>
 <main id="main">
@@ -974,7 +974,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 <section id="faq" class="faq" data-8b-section="faq">
   <div class="faq__intro">
     <h2 class="m-text-2 faq__title" data-8b-motion="tide" data-8b-split="lines">Antes de pedir</h2>
-    <p class="m-text faq__note">Ficou alguma dúvida? <a class="m-link" href="#contact">pergunte pelo formulário</a>.</p>
+    <p class="m-text faq__note">Ficou alguma dúvida? <a class="m-link" href="https://wa.me/5583998761770" target="_blank" rel="noopener">pergunte pelo WhatsApp</a>.</p>
   </div>
   <div class="faq__list" data-8b-items>
     <details class="faq__item"><summary class="m-btn-3"><span class="m-btn-3__label">Como faço um pedido?</span><span class="m-btn-3__icon" aria-hidden="true"></span></summary><p class="m-text faq__answer">Preencha o formulário desta página; a mensagem segue pelo WhatsApp.</p></details>
@@ -1005,8 +1005,9 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     <p class="m-text-3">Conte o que você procura: tamanho do vaso, tipo de planta ou ocasião.</p>
     <div class="ph contact__ph" data-8b-motion="aperture"><div class="ph__in"><img src="https://images.unsplash.com/photo-1664546046715-e039cfce393a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8d29vZGVuJTIwZmlzaGluZyUyMGJvYXQlMjBtZWRpdGVycmFuZWFufGVufDF8MHx8fDE3OTEzODEzNDh8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=660&amp;q=60" alt="Foto provisória, a substituir" width="1600" height="1067" loading="lazy"></div></div>
     <dl class="contact__lines">
-      <dt class="m-text-4">Endereço</dt><dd>A definir</dd>
-      <dt class="m-text-4">Horário</dt><dd>A definir</dd>
+      <dt class="m-text-4">Endereço</dt><dd>Sítio São Francisco</dd>
+      <dt class="m-text-4">Horário</dt><dd>Das 8h às 16h30</dd>
+      <dt class="m-text-4">WhatsApp</dt><dd><a class="m-link" href="https://wa.me/5583998761770" target="_blank" rel="noopener">WhatsApp (83) 99876-1770</a></dd>
     </dl>
     <ul class="contact__ways" data-8b-items>
       <li><span class="m-text-4">Vasos</span><p class="m-text">Diga tamanho, formato e quantidade.</p></li>
@@ -1042,8 +1043,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
     </nav>
     <div class="footer__col">
       <p class="m-text-4">Fale conosco</p>
-      <a class="m-link" href="#contact">Fazer pedido</a>
-      
+      <a class="m-link" href="#contact">Sítio São Francisco</a>
+      <a class="m-link" href="https://wa.me/5583998761770" target="_blank" rel="noopener">WhatsApp (83) 99876-1770</a>
       
       
     </div>
@@ -1273,8 +1274,8 @@ if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAni
 })();
 </script>
 <script>
-// Número com 55 + DDD, somente dígitos. Vazio: o WhatsApp pede para escolher o contato.
-const WHATSAPP = "";
+// Número com 55 + DDD, somente dígitos.
+const WHATSAPP = "5583998761770";
 document.querySelector(".contact__form").addEventListener("submit", function () {
   if (!this.checkValidity()) return;
   const d = new FormData(this);
