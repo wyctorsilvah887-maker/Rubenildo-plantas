@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rubenildo Plantas | Vasos de cimento, floricultura e viveiro</title>
+<meta name="description" content="Vasos de cimento artesanais, flores e mudas direto do viveiro.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marca" href="#inicio">Rubenildo <em>Plantas</em></a>
+  <nav><a href="#vasos">Vasos</a><a href="#flores">Floricultura</a><a href="#viveiro">Viveiro</a><a href="#contato">Contato</a></nav>
+</header>
+<main>
+  <section id="inicio" class="hero">
+    <div class="texto">
+      <h1>Do cimento à flor, feito à mão.</h1>
+      <p>Vasos artesanais, flores e mudas do nosso viveiro para a sua casa e o seu jardim.</p>
+      <a class="botao" data-zap="Olá! Quero fazer um pedido.">Pedir pelo WhatsApp</a>
+    </div>
+    <div class="palco">
+      <canvas id="cena" aria-label="Vaso de cimento com planta em 3D. Arraste para girar."></canvas>
+      <small>Arraste para girar</small>
+    </div>
+  </section>
+
+  <section id="vasos">
+    <h2>Vasos de cimento</h2>
+    <p>Moldados um a um. Cada peça tem textura própria.</p>
+    <div class="grade" data-lista="vasos"></div>
+  </section>
+
+  <section id="flores" class="escura">
+    <h2>Floricultura</h2>
+    <p>Arranjos e flores para presentear ou decorar.</p>
+    <div class="grade" data-lista="flores"></div>
+  </section>
+
+  <section id="viveiro">
+    <h2>Viveiro de plantas</h2>
+    <p>Mudas cultivadas com cuidado, com orientação de plantio.</p>
+    <div class="grade" data-lista="viveiro"></div>
+  </section>
+
+  <section id="contato" class="escura">
+    <h2>Fale com a gente</h2>
+    <p>Conte o que você procura: tamanho do vaso, tipo de planta ou ocasião.</p>
+    <a class="botao" data-zap="Olá! Gostaria de um orçamento.">Pedir orçamento</a>
+    <p class="endereco">Endereço e horário de funcionamento: a definir</p>
+  </section>
+</main>
+<footer>Rubenildo Plantas</footer>
+<script src="dados.js"></script>
+<script src="cena.js"></script>
+</body>
+</html>
